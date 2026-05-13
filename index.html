@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen: Ecosistema del Manglar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <!-- Top bar -->
+  <div class="top-bar">
+    <button class="btn-cerrar" onclick="alert('Salir del cuestionario')">×</button>
+    <div class="progreso-circulo" id="numPregunta">1/5</div>
+    <div class="puntos-badge">
+      <div class="puntos-icono">★</div>
+      <span id="puntajeActual">0</span>
+    </div>
+  </div>
+
+  <!-- Contenedor del Quiz -->
+  <div id="quiz">
+    <!-- Imagen -->
+    <div class="imagen-contenedor">
+      <img id="imagenPregunta" src="img/mangrove.png" alt="Imagen del manglar">
+    </div>
+
+    <!-- Pregunta -->
+    <div class="pregunta-info">Biología y Naturaleza</div>
+    <div class="enunciado" id="enunciado">Cargando pregunta...</div>
+
+    <!-- Opciones -->
+    <div class="opciones" id="opciones"></div>
+
+    <!-- Retroalimentación -->
+    <div class="retroalimentacion" id="retroalimentacion"></div>
+
+    <!-- Botones de Acción -->
+    <button class="btn-accion btn-confirmar" id="btnConfirmar" disabled onclick="confirmarRespuesta()">
+      Comprobar
+    </button>
+    <button class="btn-accion btn-siguiente" id="btnSiguiente" onclick="siguientePregunta()">
+      Siguiente
+    </button>
+  </div>
+
+  <!-- Pantalla de Resultados -->
+  <div class="pantalla-resultados" id="resultados">
+    <div class="circulo-puntaje">
+      <div class="puntaje-numero" id="numCorrectas">0</div>
+      <div class="puntaje-total" id="totalPreguntas">de 5</div>
+    </div>
+    <h2 class="titulo-resultado" id="tituloResultado">Resultados</h2>
+    <p class="mensaje-resultado" id="mensajeResultado"></p>
+    
+    <div class="resumen-contenedor" id="resumenRespuestas"></div>
+
+    <button class="btn-accion btn-reiniciar" onclick="inicializar()">Volver a intentar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
